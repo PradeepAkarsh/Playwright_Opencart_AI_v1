@@ -1,0 +1,5 @@
+1.  Run prompt for creating Project structure, i am using copilot agent, reffer "NOTE.txt" file for more details, 16th point.
+2.  Follow the steps from "Framework-Step-By-Step.md" file.
+3.  Extra files are which are required, they are in Desktop -> Playwright project file (folder) -> extra files (folder).
+4.  In "utils -> CustomeReport.ts" file you can make some changes, like Project name.
+5.  utility file contails, Data generator, Data reader, Db client, helper,

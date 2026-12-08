@@ -1,0 +1,75 @@
+***i have changed the website url folder, "opencart/upload" to "opencart" once you do, then were ever you see "opencart/upload"
+change it to "opencart"
+
+0.  Pre-requisites 
+    Node.js     installed
+    VS Code     installed
+
+1.  How to generate Api key for OpenRouter and use that key in your project.
+    Follow the Youtube link (https://www.youtube.com/watch?v=cQMLmOlzdJc&list=PLUDwpEzHYYLtvMVjc-Va3RXLKtdB-ofc2&index=23)
+
+2.  Timing (45:00)
+
+3.  Once you get the Key save it somewhere till you use it. because
+    once you close that key dispalay popup window, then you cannot see that key again.
+
+4.  Install Command-code ai in your Playwright project, use this command
+    "npm i -g command-code@latest"
+
+5.  Command-code URL for different type of commands
+    https://commandcode.ai/docs/quickstart
+
+6.  For Install                 -   npm i -g command-code@latest
+    For Verify install          -   cmdc --version
+    Login to Command Code       -   cmdc login
+    Run the Command Code CLI    -   cmdc
+
+7.  Once you done with installation, you need to login into Command-code using GitHub
+    for that you need API Key. and you can genertae it from this URL.
+    https://commandcode.ai/PradeepAkarsh/settings/keys
+    
+8.  This is my API Key : 
+    user_5TaAde9TuJJK9efsuPfEQDRAnpTw9yZAs7xX5rG3p4fnWBdq5bhaqDeTKS9zwenbFjpPxXEjH219Ks27Sk4BBjVd
+
+9.  Now use "cmdc login" in Terminal to login into commandcode, and it asks for API Key
+    ans also opens a browser window where it ask for verfication, once done.
+    It will create API key automatically in commandcode Api keys section and it will use it.
+    If done correctly, you will see " Logged in as (GitHub Username will be displayed here)"
+
+10. Now to get started you need to use command "cmdc" i.e (CommandCode)
+    Once Executed it will ask for "Trust the project folder" say yes.
+
+11. Now after trusting, interminal you can see "Ask your questin", 
+    if you use "/", it will give you suggestion what all options it has.
+    In GitHub copilot also if you use "/" it will show suggestion.
+
+12. If you want change Terminal pannel to the right side, in termianl section,
+    right click on termianl tab -> panel position -> here you can see all directions.
+
+13. If youn close the Terminal window. select any file from project, if dont have 
+    just create it, and when you select the file, in right side you can see of window
+    you can see the CommandCode icon, click on it.
+    OR
+    use (ctrl + back tick "`", from tilt symbole keyboard button, below escape button)
+    and window will be opened.
+
+14. Once done, you can see alredy it is connected and logged in, if not, then it will 
+    ask you to login in again. just do it. and once clicked on button it ask for verification
+    once done you it will show you, verficationis completed and closethe browser tab,
+    and got to VS Code.
+
+15. Install another plugin called Caveman, this is the url "https://github.com/juliusbrussee/caveman"
+    this will help in redusing number of tokens for all agents, how this will help
+    when you get response it will provide in 2-3 line, but with "caveman" it will give 
+    short answers, to reduce the tokens.
+
+16. Use another Agent called "copilot", in terminal use command,
+    copilot     -   to launch copilot CLI "command line interface"
+    login       -   to login into copilot vai browser and use password for login.
+    /           -   for help, it will show all commands, and type what you need.
+
+** https://fakestoreapi.com/ **
+For API
+
+17. Only sensitive data we should put in ".env" (environment) file.
+

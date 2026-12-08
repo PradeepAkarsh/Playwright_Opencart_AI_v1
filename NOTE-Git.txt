@@ -1,0 +1,67 @@
+Pre requist :
+URL : https://git-scm.com/install/windows
+Install the git into your device
+Version check = git --version
+Create a Github account 
+URL : https://github.com/
+
+
+
+
+Git     :   Git is a distributed version control system that helps developers track 
+            changes in code and collaborate on projects.
+
+GitHub  :   GitHub is a cloud-based platform for hosting Git repositories, 
+            enabling collaboration and version control.
+
+Git     :   To interact with a remote Git repository (like GitHub or GitLab), 
+            we need Git installed on our computer. On Windows, 
+            we commonly use Git Bash—a command-line tool that lets us 
+            run Git commands and connect to the cloud repository.
+
+
+
+Git moves code from your local machine to the cloud (GitHub, GitLab, or Bitbucket) in four distinct stages.
+
+    1.  Working Directory:  The local project folder on your computer where you create, 
+        edit, and delete files.
+
+        File state:     Untracked (new files Git does not know about yet) or 
+                        Modified (existing files with unsaved changes).
+        Next command:   git add <file> (or git add . for all files) moves changes 
+                        to the Staging Area.
+
+    2.  Staging Area (Index): A temporary holding area where you review and group specific changes 
+        before saving them permanently.
+
+        File state:     Staged / Tracked — Git is now watching these changes and 
+                        preparing them for the next snapshot.
+        Next command:   git commit -m "your message" permanently records the staged 
+                        changes into your local history.
+
+    3.  Local Git Repository: A hidden .git database inside your project folder that stores 
+        your complete commit history, branches, and snapshots offline.
+        
+        File state:     Committed — safely saved on your machine with a unique commit ID, ready 
+                        to be shared.
+                    
+        Next command:   git push origin <branch> uploads your local commits to the cloud server.
+    4.  Remote Git Repository (Cloud):    The central copy of your repository hosted on a cloud platform 
+        (like GitHub, GitLab, or Bitbucket) for backup and team collaboration.
+        
+        File state:     Remote / Synced — live on the server so teammates can view, review, 
+        or download (git pull) your updates.
+
+Quick-Reference Table :-
+Stage                   Location                    File State                  Command to Advance
+1. Working Directory    Your computer               Untracked / Modified        git add .
+2. Staging Area         Local .git index            Staged / Tracked            git commit -m "msg"
+3. Local Repository     Local .git folder           Committed                   git push
+4. Remote Repository    Cloud (GitHub, etc.)        Remote / Synced             (Synced — use git pull to fetch updates)
+
+.gitignore :    A .gitignore is a plain text file in your project's root folder that tells Git which files and folders to skip—so they never get tracked, 
+                committed, or pushed to the cloud.
+what will do is we create duplicate file of ".env" and name the duplicate file somthing like ".git.excample"
+now will erase the imortant data from ".git.example"  and while pusihing the project will push only ".git.example" not the ".env" file.
+
+
