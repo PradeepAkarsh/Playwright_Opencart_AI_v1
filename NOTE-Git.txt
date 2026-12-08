@@ -5,6 +5,9 @@ Version check = git --version
 Create a Github account 
 URL : https://github.com/
 
+For learning Git use this URL :-
+https://www.youtube.com/watch?v=QKVarScQigI&list=PLUDwpEzHYYLuMNNTu0EdWBeBtXdRhj4Lv
+
 
 
 
