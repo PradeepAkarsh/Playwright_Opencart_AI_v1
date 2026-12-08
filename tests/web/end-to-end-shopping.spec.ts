@@ -16,7 +16,7 @@ import { RandomDataUtil } from '../../utils/dataGenerator';
 test.describe.serial('End-to-End Shopping Flow', () => {
     test.setTimeout(120_000);
 
-    test('Complete customer shopping journey @master @sanity @regression @end-to-end @web', async ({
+    test('Complete customer shopping journey @master @sanity @regression @e2e @web', async ({
         homePage,
         registerPage,
         accountPage,

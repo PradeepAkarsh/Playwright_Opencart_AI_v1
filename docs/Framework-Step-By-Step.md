@@ -557,26 +557,30 @@ Update `package.json` to add the following custom scripts for running tagged tes
 
 ```json
 "scripts": {
+  "test:api": "playwright test --grep @api",
+  "test:web": "playwright test --grep @web",
   "test:master": "playwright test --grep @master",
   "test:sanity": "playwright test --grep @sanity",
   "test:regression": "playwright test --grep @regression",
+  "test:e2e": "playwright test --grep @e2e --headed",
   "test:datadriven": "playwright test --grep @datadriven",
   "test:master:headed": "playwright test --grep @master --headed",
-  "test:e2e": "playwright test --grep @e2e --headed",
-  "test:sanity:debug": "playwright test --grep @sanity --debug"
+  "test:sanity:debug": "playwright test --grep @sanity --debug",
 }
 ```
 ### Example Commands to Run the Tests
 
 | Command | Description |
 | :--- | :--- |
-| `npm run test:master` | Run tests tagged `@master` |
-| `npm run test:sanity` | Run tests tagged `@sanity` |
-| `npm run test:regression` | Run tests tagged `@regression` |
-| `npm run test:datadriven` | Run tests tagged `@datadriven` |
-| `npm run test:master:headed` | Run `@master` tests in headed mode |
-| `npm run test:e2e` | Run `@e2e` tests in headed mode |
-| `npm run test:sanity:debug` | Run `@sanity` tests with Playwright debug mode |
+| `npm run test:api` | Run tests tagged with `@api` |
+| `npm run test:web` | Run tests tagged with `@web` |
+| `npm run test:master` | Run tests tagged with `@master` |
+| `npm run test:sanity` | Run tests tagged with `@sanity` |
+| `npm run test:regression` | Run tests tagged with `@regression` |
+| `npm run test:e2e` | Run tests tagged with `@e2e` |
+| `npm run test:datadriven` | Run tests tagged with `@datadriven` |
+| `npm run test:master:headed` | Run tests tagged with `@master` tests in headed mode |
+| `npm run test:sanity:debug` | Run tests tagged with `@sanity` tests with Playwright debug mode |
 
 ### Run the Tests
 
