@@ -97,3 +97,7 @@ Here is the ideal, logical order to follow from first-time setup to daily update
 15. `git status` — Verifies that all intended files are staged before committing.
 16. `git commit -m "added package.json, Frameworkstep-By-Step.md, tests/web/end-to-end-shopping.spec.ts file"` — Saves the staged files as a new commit in your local repository.
 17. `git push origin master` — Pushes your new local commit to the `master` branch on GitHub.
+
+
+
+
