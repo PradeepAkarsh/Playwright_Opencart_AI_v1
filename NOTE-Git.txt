@@ -68,3 +68,32 @@ what will do is we create duplicate file of ".env" and name the duplicate file s
 now will erase the imortant data from ".git.example"  and while pusihing the project will push only ".git.example" not the ".env" file.
 
 
+Commands : used in Playwright_Opencart_AI_v1 project.
+
+Here is the ideal, logical order to follow from first-time setup to daily updates (moving the credential setup before your first push so you avoid login errors):
+
+**Phase 1: One-Time Global Setup**
+
+1. `git --version` — Checks that Git is installed and displays its current version.
+2. `git config --global user.name "Pradeep"` — Sets your global Git username for commit records.
+3. `git config --global user.email "pradeep.akarsh92@gmail.com"` — Sets your global Git email address for commit records.
+4. `git config --global credential.helper manager` — Enables Git Credential Manager for browser-based GitHub authentication.
+
+**Phase 2: Initialize & Connect Repository**
+5. `git init` — Initializes a new empty local Git repository in your project folder.
+6. `git remote add origin [https://github.com/PradeepAkarsh/Playwright_Opencart_AI_v1.git](https://github.com/PradeepAkarsh/Playwright_Opencart_AI_v1.git)` — Links your local repository to your remote GitHub repository.
+7. `git remote -v` — Verifies the connected remote repository URLs for fetch and push.
+
+**Phase 3: First Commit & Push**
+8. `git add .` — Stages all untracked and modified files in the project for the first commit.
+9. `git commit -m "Initial commit"` — Permanently saves the staged files into your local Git repository.
+10. `git push -u origin master` — Uploads your initial `master` branch commits to GitHub and links it to `origin/master`.
+
+**Phase 4: Daily Workflow (Future Updates)**
+11. `git status` — Shows which files in your working directory have been modified since the last commit.
+12. `git add package.json` — Stages the modified `package.json` file.
+13. `git add docs/Framework-Step-By-Step.md` — Stages the modified `Framework-Step-By-Step.md` file.
+14. `git add tests/web/end-to-end-shopping.spec.ts` — Stages the modified `end-to-end-shopping.spec.ts` test file.
+15. `git status` — Verifies that all intended files are staged before committing.
+16. `git commit -m "added package.json, Frameworkstep-By-Step.md, tests/web/end-to-end-shopping.spec.ts file"` — Saves the staged files as a new commit in your local repository.
+17. `git push origin master` — Pushes your new local commit to the `master` branch on GitHub.
