@@ -98,6 +98,15 @@ Here is the ideal, logical order to follow from first-time setup to daily update
 16. `git commit -m "added package.json, Frameworkstep-By-Step.md, tests/web/end-to-end-shopping.spec.ts file"` — Saves the staged files as a new commit in your local repository.
 17. `git push origin master` — Pushes your new local commit to the `master` branch on GitHub.
 
+Note :-
+check the github/Workflow/playwright.yml file. with that only you can execute tests in gitHub Workflow.
+
+To run test from github repository, go to github account -> progect repository -> select "Action" in tab section,
+select one Workflow on left side from All workflow list (if it is already exist) and then click on 
+"Run workflow" (select recommended options from popup, like : Select test suite, Select browser, Run mode) 
+and click on "run workflow" to execute  the test.
+Now to see the status of that workflow, click on that newly added "workflow" inside of the "workflow runs" 
+now click on test, now you can see the status of that particular workflow.
 
 
 
