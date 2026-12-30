@@ -111,8 +111,7 @@ pipeline {
         from: "pradeep.akarsh92@gmail.com", //Replace with the sender's email address
         replyTo: "pradeep.akarsh92@gmail.com",  //Replace with the recipient's email address
         mimeType: "text/html" //Defines the format of the email body. text/html allows HTML formatting (tables, colors, bold text, links, etc.).
-      )4//?
-      775
+      )
     }
     success {
       script {
