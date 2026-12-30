@@ -1,0 +1,80 @@
+Basic Commands :->
+
+"Docker-compose version" :
+    It will show all commands which can be used inside docker.
+    Basic Commands
+
+"docker version"
+    Displays the Docker version installed on the system.
+
+"docker-v"
+    Short form of docker version. It shows the Docker version.
+
+"docker info"
+    Provides detailed information about the Docker installation.
+
+"docker--help"
+    Displays general help information.
+    Example: To get information about specific commands:
+            *  docker images--help: Details about managing images.
+            *  docker run --help: Details about running containers.
+
+"docker login" :
+    Logs into a Docker registry, such as Docker Hub. Used for push or pull docker images from Docker Hub. 
+
+
+
+Images Commands :->
+
+"docker images"
+    Lists all the Docker images present on the machine.
+
+"docker pull"
+    Pulls an image from a Docker registry. You can find Docker images here:
+        https://hub.docker.com/search?q=&type=image
+            Example: docker pull ubuntu
+
+"docker rmi"
+    Removes Docker images.
+        *    docker images-q: Lists image IDs.
+        *    docker rmi <image ID>: Deletes the specified image.
+        *    After deletion, confirm with docker images.
+
+
+
+Container Commands :->
+
+"docker ps" & "docker run"
+    * docker ps: Lists running containers.
+    * docker run <image>: Creates a container from a specified image. If local image is not available then it will pull from Docker Hub automatically.
+        * Example: docker run ubuntu.
+        * Example: docker run -it ubuntu //For interaction
+
+"docker start"
+        Starts a stopped container.
+            Example: docker start <container id>.
+
+"docker stop"
+        Stops a running container.
+            Example: docker stop <container id>.
+
+"docker rm"
+        Removes a container.
+            Example: docker rm <container id or name>
+
+
+System Commands :->
+
+"docker stats"
+        Provides resource usage statistics for running containers, such as CPU, memory, etc.
+
+"docker system df"
+        Displays disk usage related to Docker.
+
+"docker system prune"
+        Cleans up unused data, such as stopped containers.
+            docker system prune -f: Forcefully removes all stopped containers.
+
+These commands form the basic toolkit for managing Docker containers and images, 
+as well as maintaining the Docker environment.
+

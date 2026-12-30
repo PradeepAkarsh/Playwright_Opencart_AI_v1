@@ -804,7 +804,7 @@ Make sure you have **Docker Desktop** installed:
 
 | File                   | What It Does                                                                                                                                           |
 | ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `Dockerfile`           | Defines the Docker image — starts from `playwright:v1.62.0-noble`, installs npm dependencies, copies source code, sets up the entrypoint.              |
+| `Dockerfile`           | Defines the Docker image — starts from `playwright:v1.64.1-noble`, installs npm dependencies, copies source code, sets up the entrypoint.              |
 | `docker-compose.yml`   | Orchestrates the container — tells Docker which image to build, which files to mount, which environment variables to use, and which test suite to run. |
 | `docker-entrypoint.sh` | A smart script that translates a simple suite name (like `sanity` or `api`) into the correct `npm run` command. You never need to edit this.           |
 | `.dockerignore`        | Tells Docker which files to skip when building the image (e.g., `node_modules`, `.env`, old reports). Keeps the image small and secure.                |
@@ -813,8 +813,8 @@ Make sure you have **Docker Desktop** installed:
 ## `Dockerfile`
 
 ```text
-# Base image with Playwright v1.62.0, Node.js, and system dependencies
-FROM mcr.microsoft.com/playwright:v1.62.0-noble
+# Base image with Playwright v1.64.1, Node.js, and system dependencies
+FROM mcr.microsoft.com/playwright:v1.64.1-noble
 
 # Set working directory
 WORKDIR /app

@@ -562,7 +562,7 @@ Update `package.json` to add the following custom scripts for running tagged tes
   "test:master": "playwright test --grep @master",
   "test:sanity": "playwright test --grep @sanity",
   "test:regression": "playwright test --grep @regression",
-  "test:e2e": "playwright test --grep @e2e --headed",
+  "test:e2e": "playwright test --grep @e2e",
   "test:datadriven": "playwright test --grep @datadriven",
   "test:master:headed": "playwright test --grep @master --headed",
   "test:sanity:debug": "playwright test --grep @sanity --debug",
