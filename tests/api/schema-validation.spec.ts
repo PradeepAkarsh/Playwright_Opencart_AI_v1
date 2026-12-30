@@ -12,7 +12,7 @@ const ajv = new Ajv({ allErrors: true });
 
  test.describe('FakeStore JSON Schema Validation', () => {
     test('Product response matches schema @master @sanity @regression @api', async ({ request }) => {
-        const id = Number(process.env.PRODUCT_ID ?? 1);
+        const id = Number(process.env.PRODUCT_ID || 1);
         const route = Routes.GET_PRODUCT_BY_ID.replace('{id}', String(id));
         const response = await request.get(`${BASE_URL}${route}`);
         expect(response.status()).toBe(200);
@@ -23,7 +23,7 @@ const ajv = new Ajv({ allErrors: true });
     });
 
     test('User response matches schema @master @sanity @regression @api', async ({ request }) => {
-        const id = Number(process.env.USER_ID ?? 1);
+        const id = Number(process.env.USER_ID || 1);
         const route = Routes.GET_USER_BY_ID.replace('{id}', String(id));
         const response = await request.get(`${BASE_URL}${route}`);
         expect(response.status()).toBe(200);
@@ -34,7 +34,7 @@ const ajv = new Ajv({ allErrors: true });
     });
 
     test('Cart response matches schema @master @sanity @regression @api', async ({ request }) => {
-        const id = Number(process.env.CART_ID ?? 1);
+        const id = Number(process.env.CART_ID || 1);
         const route = Routes.GET_CART_BY_ID.replace('{id}', String(id));
         const response = await request.get(`${BASE_URL}${route}`);
         expect(response.status()).toBe(200);

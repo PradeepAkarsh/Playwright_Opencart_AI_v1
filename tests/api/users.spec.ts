@@ -6,8 +6,8 @@ import { RandomDataUtil } from '../../utils/dataGenerator';
 dotenv.config();
 
 const BASE_URL = process.env.API_BASE_URL || Routes.BASE_URL;
-const USER_ID = Number(process.env.USER_ID ?? 1);
-const LIMIT = Number(process.env.LIMIT ?? 3);
+const USER_ID = Number(process.env.USER_ID || 1);
+const LIMIT = Number(process.env.LIMIT || 3);
 
  test.describe('FakeStore Users API Tests', () => {
     test('GET - All users @master @sanity @regression @api', async ({ request }) => {

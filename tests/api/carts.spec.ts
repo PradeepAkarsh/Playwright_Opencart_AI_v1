@@ -6,9 +6,9 @@ import { RandomDataUtil } from '../../utils/dataGenerator';
 dotenv.config();
 
 const BASE_URL = process.env.API_BASE_URL || Routes.BASE_URL;
-const CART_ID = Number(process.env.CART_ID ?? 1);
-const USER_ID = Number(process.env.USER_ID ?? 1);
-const LIMIT = Number(process.env.LIMIT ?? 3);
+const CART_ID = Number(process.env.CART_ID || 1);
+const USER_ID = Number(process.env.USER_ID || 1);
+const LIMIT = Number(process.env.LIMIT || 3);
 const START_DATE = process.env.START_DATE || '2019-12-10';
 const END_DATE = process.env.END_DATE || '2020-10-10';
 

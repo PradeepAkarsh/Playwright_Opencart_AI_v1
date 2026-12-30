@@ -40,6 +40,7 @@ pipeline {
   environment {
     NODE_ENV = 'test'
     CI = '1'
+    API_BASE_URL = 'https://fakestoreapi.com'
   }
   stages {
     stage('🔄 Checkout') {
